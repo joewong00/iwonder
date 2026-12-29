@@ -47,8 +47,8 @@ Only in the darkness can you see the stars.
 ### Images
 
 <div class="image-gallery">
-<img src="/iwonder/images/stars-part-1-formation/image_2.jpg" alt="Image">
-<img src="/iwonder/images/stars-part-1-formation/image_3.jpg" alt="Image">
+<img src="/images/stars-part-1-formation/image_2.jpg" alt="Image">
+<img src="/images/stars-part-1-formation/image_3.jpg" alt="Image">
 </div>
 
 <br>

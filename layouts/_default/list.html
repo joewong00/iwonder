@@ -25,10 +25,10 @@
             <ul class="list-group list-group-flush mb-5">
               {{ range where .Site.RegularPages "Section" "posts" }}
               <li class="list-group-item d-flex justify-content-between align-items-center" style="background: transparent;">
-                <a class="browse-link text-decoration-none" href="{{ .RelPermalink }}" style="color: var(--text-color);">
+                <a class="browse-link text-decoration-none me-3" href="{{ .RelPermalink }}" style="color: var(--text-color);">
                   <h5 class="mb-0">{{ .Title }}</h5>
                 </a>
-                <span class="text-muted small">{{ .Date.Format "Jan 2, 2006" }}</span>
+                <span class="text-muted small text-nowrap">{{ .Date.Format "Jan 2, 2006" }}</span>
               </li>
               {{ end }}
             </ul>
@@ -36,10 +36,10 @@
             <ul class="list-group list-group-flush">
               {{ range .Pages }}
               <li class="list-group-item d-flex justify-content-between align-items-center" style="background: transparent;">
-                <a class="browse-link text-decoration-none" href="{{ .RelPermalink }}" style="color: var(--text-color);">
+                <a class="browse-link text-decoration-none me-3" href="{{ .RelPermalink }}" style="color: var(--text-color);">
                   <h5 class="mb-0">{{ .Title }}</h5>
                 </a>
-                <span class="text-muted small">{{ .Date.Format "Jan 2, 2006" }}</span>
+                <span class="text-muted small text-nowrap">{{ .Date.Format "Jan 2, 2006" }}</span>
               </li>
               {{ end }}
             </ul>

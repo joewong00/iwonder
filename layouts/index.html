@@ -11,7 +11,7 @@
       <div class="search-wrapper">
         <div class="search-input-group">
           <i class="bi bi-search search-icon-left"></i>
-          <input type="text" id="blog-search-input" class="search-input" placeholder="Search articles by title, content, or category..." aria-label="Search articles">
+          <input type="text" id="blog-search-input" class="search-input" placeholder="Search articles..." aria-label="Search articles">
           <button id="blog-search-clear" class="search-clear-btn" aria-label="Clear search">
             <i class="bi bi-x-circle-fill"></i>
           </button>
@@ -32,29 +32,7 @@
 
         {{ range $pages.ByDate.Reverse }}
           <div class="col-lg-4 col-md-6 blog-card-item">
-            <article class="card mb-4">
-              <header class="card-header">
-                <div class="card-meta">
-                  <time class="timeago">{{ .Date.Format "Jan 2, 2006" }}</time>
-                  {{ with .Params.categories }}
-                    in 
-                    {{ $len := len . }}
-                    {{ range $index, $category := . }}
-                      <a href="{{ printf "categories/%s/" ($category | urlize) | absURL }}" class="card-category text-decoration-none position-relative z-3" style="color: var(--brand-color);">{{ $category }}</a>{{ if ne (add $index 1) $len }}, {{ end }}
-                    {{ end }}
-                  {{ end }}
-                </div>
-                <a href="{{ .RelPermalink }}" class="stretched-link text-decoration-none">
-                  <h4 class="card-title">{{ .Title }}</h4>
-                </a>
-              </header>
-                {{ with .Params.image }}
-                  <img class="card-img" style="border-radius: 0;" src="{{ . | absURL }}" alt="">
-                {{ end }}
-              <div class="card-body">
-                <p class="card-text">{{ .Summary }}</p>
-              </div>
-            </article>
+            {{ partial "card.html" . }}
             
             <!-- Hidden search keywords database -->
             <div class="search-metadata d-none">
@@ -88,7 +66,7 @@
 
     // Helper to escape regex special characters
     function escapeRegExp(string) {
-      return string.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      return string.replace(/[.*+?^${}()|[\]\\\/]/g, '\\$&');
     }
 
     searchInput.addEventListener('input', () => {
@@ -112,9 +90,9 @@
         const categories = card.querySelector('.search-categories')?.textContent || '';
         const body = card.querySelector('.search-body')?.textContent || '';
 
-        // Create whole word pattern match using regex word boundaries (\b)
+        // Match from the start of a word, so results appear while typing
         const escapedQuery = escapeRegExp(query);
-        const regex = new RegExp('\\b' + escapedQuery + '\\b', 'i');
+        const regex = new RegExp('(^|[^\\p{L}\\p{N}])' + escapedQuery, 'iu');
 
         return regex.test(title) || 
                regex.test(summary) || 

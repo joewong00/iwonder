@@ -47,8 +47,8 @@ In a sense, you would have travelled into the future!
 ### Images
 
 <div class="image-gallery">
-<img src="/iwonder/images/special-relativity-part-2-time-dilation/image_2.png" alt="Image">
-<img src="/iwonder/images/special-relativity-part-2-time-dilation/image_3.png" alt="Image">
+<img src="/images/special-relativity-part-2-time-dilation/image_2.png" alt="Image">
+<img src="/images/special-relativity-part-2-time-dilation/image_3.png" alt="Image">
 </div>
 
 <br>

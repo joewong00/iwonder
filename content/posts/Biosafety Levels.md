@@ -37,12 +37,6 @@ Exactly how much of a risk for different biosafety level you may ask? (Table for
 | 4               | Marburg virus, Ebola virus, Variola virus, Lassa virus                           |
 
 <br>
-<!--Keywords-->
-<hr>
-
-### Keywords
-
-<br>
 <!--Images-->
 <hr>
 
@@ -50,7 +44,7 @@ Exactly how much of a risk for different biosafety level you may ask? (Table for
 
 <div class="row">
 	<div class="column">
-		<img src="/iwonder/images/biosafety-level/biohazard2.JPG" alt="">
+		<img src="/images/biosafety-level/biohazard2.JPG" alt="">
 	</div>
 </div>
 

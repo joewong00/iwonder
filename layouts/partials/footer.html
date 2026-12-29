@@ -1,20 +1,18 @@
 <footer class="site-footer bg-dark">
-  <data class="u-url" href="{{ .Site.BaseURL }}"></data>
+  <data class="u-url" value="{{ .Site.BaseURL }}"></data>
   <div class="container">
 
-    <nav class="nav nav-pills nav-fill">
+    <nav class="d-flex justify-content-between">
       <a class="footer-heading" style="color: grey;" href="{{ .Site.BaseURL }}">
         <logo><img src="{{ "images/iwonder-logo.png" | absURL }}" alt="LOGO" height="30px"></logo>{{ .Site.Title }}
       </a>
-      <a class="nav-item">
+      <div class="footer-links">
         {{ range .Site.Menus.main }}
           {{ if ne .Name "Home" }}
-          <li>
-            <a class="nav-link" href="{{ .URL | absURL }}">{{ .Name }}</a>
-          </li>
+            <a class="nav-link" href="{{ .URL }}">{{ .Name }}</a>
           {{ end }}
         {{ end }}
-      </a>
+      </div>
     </nav>
 
     <hr style="opacity:0.3; color:gray; margin-top: 0px; margin-bottom: 10px; padding: -1px;">

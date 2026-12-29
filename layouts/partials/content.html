@@ -1,0 +1,12 @@
+{{- /* Page content, with its pictures swapped for smaller, lazy-loaded copies */ -}}
+{{- $content := .Content | string -}}
+{{- range (findRE `<img src="/images/[^"]+"` $content) | uniq -}}
+  {{- $tag := . -}}
+  {{- $path := replaceRE `<img src="/(.*)"` "$1" $tag | htmlUnescape -}}
+  {{- with resources.Get $path -}}
+    {{- $img := .Resize (printf "%dx webp" (math.Min 1200 .Width | int)) -}}
+    {{- $new := printf `<img src="%s" width="%d" height="%d" loading="lazy"` $img.Permalink $img.Width $img.Height -}}
+    {{- $content = replace $content $tag $new -}}
+  {{- end -}}
+{{- end -}}
+{{- $content | safeHTML -}}

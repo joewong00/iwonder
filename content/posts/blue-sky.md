@@ -44,8 +44,8 @@ When sunlight enters Earth’s atmosphere, shorter wavelengths like blue and vio
 ### Images
 
 <div class="image-gallery">
-<img src="/iwonder/images/blue-sky/image_2.png" alt="Image">
-<img src="/iwonder/images/blue-sky/image_3.png" alt="Image">
+<img src="/images/blue-sky/image_2.png" alt="Image">
+<img src="/images/blue-sky/image_3.png" alt="Image">
 </div>
 
 <br>

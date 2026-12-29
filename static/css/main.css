@@ -165,6 +165,8 @@ blockquote > :last-child {
 }
 
 .post .content pre code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
   background-color: transparent !important;
   color: inherit !important;
   padding: 0;
@@ -192,6 +194,14 @@ blockquote > :last-child {
   border-radius: 1rem;
 }
 
+#overrides .navbar a {
+  text-decoration: none;
+}
+
+#overrides .navbar .nav-link:hover .hlink {
+  color: var(--brand-color) !important;
+}
+
 /* =========================================
    Footer
    ========================================= */
@@ -214,18 +224,29 @@ blockquote > :last-child {
   }
 }
 
-@media only screen and (max-width: 400px) {
-  .site-footer .nav-link {
-    display: none;
-  }
+.footer-links {
+  display: flex;
+  gap: 1.5rem;
+  padding-top: 8px;
 }
 
-.nav .nav-link {
-  color: var(--grey-color) !important;
+/* The footer is dark in both themes */
+#overrides .site-footer a,
+#overrides .site-footer .nav-link,
+#overrides .site-footer .username {
+  color: #adb5bd !important;
 }
 
-.nav .nav-link:hover {
+#overrides .site-footer a:hover,
+#overrides .site-footer .nav-link:hover,
+#overrides .site-footer a:hover .username {
   color: white !important;
+}
+
+/* The logo's dark blue parts disappear on a dark background */
+[data-bs-theme="dark"] .navbar-brand img,
+.site-footer .footer-heading img {
+  filter: invert(1) hue-rotate(180deg) brightness(1.3);
 }
 
 .username:hover {
@@ -264,7 +285,7 @@ blockquote > :last-child {
 }
 
 .home .card:hover,
-.page .card:hover {
+.home .card:focus-within {
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
   transform: translateY(-5px);
 }
@@ -325,7 +346,7 @@ blockquote > :last-child {
 }
 
 #overrides .page a {
-  color: blue;
+  color: var(--brand-color);
   text-decoration: none;
 }
 
@@ -353,7 +374,7 @@ blockquote > :last-child {
 .post .card .card-title {
   font-family: var(--heading-font-family);
   font-weight: 700;
-  font-size: 3rem;
+  font-size: clamp(2rem, 8vw, 3rem);
   color: var(--text-color);
   line-height: 1.2;
 }
@@ -367,6 +388,7 @@ blockquote > :last-child {
 }
 
 .post .card-img {
+  height: auto;
   max-width: 800px;
   margin: auto;
 }
@@ -401,6 +423,13 @@ blockquote > :last-child {
   .image-gallery img {
     flex: 1 1 100%;
     max-width: 100% !important;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Justified text leaves wide gaps between words in narrow columns */
+  .post .content {
+    text-align: left;
   }
 }
 

@@ -50,7 +50,7 @@ This experience is said to have motivated Morse to develop a faster method of co
 
 ### Images
 
-<img src="/iwonder/images/morse-code/image_2.png" alt="Image">
+<img src="/images/morse-code/image_2.png" alt="Image">
 
 <br>
 <!--References-->

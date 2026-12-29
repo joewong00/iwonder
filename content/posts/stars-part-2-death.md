@@ -54,9 +54,9 @@ We are made of stardust.
 ### Images
 
 <div class="image-gallery">
-<img src="/iwonder/images/starts-part-2-death/image_2.png" alt="Image">
-<img src="/iwonder/images/starts-part-2-death/image_3.jpg" alt="Image">
-<img src="/iwonder/images/starts-part-2-death/image_4.jpg" alt="Image">
+<img src="/images/stars-part-2-death/image_2.png" alt="Image">
+<img src="/images/stars-part-2-death/image_3.jpg" alt="Image">
+<img src="/images/stars-part-2-death/image_4.jpg" alt="Image">
 </div>
 
 <br>

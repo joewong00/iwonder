@@ -42,7 +42,7 @@ but it can also consume all of you.
 
 ### Images
 
-![Image](/iwonder/images/praying-mantis/image_2.png)
+![Image](/images/praying-mantis/image_2.png)
 
 <br>
 <!--References-->

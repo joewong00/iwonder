@@ -34,7 +34,7 @@ We, organisms of the world, are merely a house built by the gene for themselves.
 <h3 id="image1">Images</h3>
 <div class="row">
 	<div class="column">
-		<img src="/iwonder/images/selfish-gene/book.jpeg" alt="">
+		<img src="/images/selfish-gene/book.jpeg" alt="">
 	</div>
 </div>
 
@@ -69,10 +69,10 @@ The death of a single sterile worker bee is no more serious to its gene, than is
 <h3 id="image2">Images</h3>
 <div class="row">
 	<div class="column">
-		<img src="/iwonder/images/selfish-gene/gene2.jpg" alt="">
+		<img src="/images/selfish-gene/gene2.jpg" alt="">
 	</div>
     <div class="column">
-		<img src="/iwonder/images/selfish-gene/bees.jpg" alt="">
+		<img src="/images/selfish-gene/bees.jpg" alt="">
 	</div>
 </div>
 
