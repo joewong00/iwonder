@@ -9,7 +9,7 @@ draft: false
 ---
 > Let’s travel back in time
 
-Have you ever wondered whether we could travel back in time? In the [Special Relativity](../special-relativity-part-1-nothing-outruns-light/) series, we learned that travelling close to the speed of light can, in a sense, allow you to travel into the future through time dilation. But what about travelling into the past?
+Have you ever wondered whether we could travel back in time? In the [Special Relativity](/posts/special-relativity-part-1-nothing-outruns-light/) series, we learned that travelling close to the speed of light can, in a sense, allow you to travel into the future through time dilation. But what about travelling into the past?
 
 <!--more-->
 
@@ -47,8 +47,8 @@ Perhaps history cannot be changed—only revisited.
 ### Images
 
 <div class="image-gallery">
-<img src="/iwonder/images/grandfather-paradox/image_2.png" alt="Image">
-<img src="/iwonder/images/grandfather-paradox/image_3.png" alt="Image">
+<img src="/images/grandfather-paradox/image_2.png" alt="Image">
+<img src="/images/grandfather-paradox/image_3.png" alt="Image">
 </div>
 
 <br>

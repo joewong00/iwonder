@@ -46,7 +46,7 @@ The name “Milky Way” comes from the appearance of our galaxy as a faint milk
 
 ### Images
 
-<img src="/iwonder/images/fermi-paradox/image_2.jpg" alt="Image">
+<img src="/images/fermi-paradox/image_2.jpg" alt="Image">
 
 <br>
 <!--References-->

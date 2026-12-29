@@ -50,7 +50,7 @@ Roses are red, violets are blue, and purple is just a supernumerary hue.
 
 ### Images
 
-<img src="/iwonder/images/rainbow-part-2-color-of-light/image_2.png" alt="Image">
+<img src="/images/rainbow-part-2-color-of-light/image_2.png" alt="Image">
 
 <br>
 <!--References-->

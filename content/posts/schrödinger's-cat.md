@@ -49,8 +49,8 @@ but it may also kill the cat!
 
 ### Images
 <div class="image-gallery">
-<img src="/iwonder/images/schrödinger's-cat/image_2.png" alt="Image">
-<img src="/iwonder/images/schrödinger's-cat/image_3.jpg" alt="Image">
+<img src="/images/schrödinger's-cat/image_2.png" alt="Image">
+<img src="/images/schrödinger's-cat/image_3.jpg" alt="Image">
 </div>
 
 <br>
@@ -62,6 +62,6 @@ but it may also kill the cat!
 - [https://en.wikipedia.org/wiki/Erwin_Schrödinger](https://en.wikipedia.org/wiki/Erwin_Schrödinger)
 - [https://en.wikipedia.org/wiki/Quantum_superposition](https://en.wikipedia.org/wiki/Quantum_superposition)
 - [https://en.wikipedia.org/wiki/Schrödinger%27s_cat](https://en.wikipedia.org/wiki/Schrödinger%27s_cat)
-- [https://www.youtube.com/watch?v=UjaAxUO6-Uw](/34f34b983dfc801aa659da82ba6a1c4e)
+- [https://www.youtube.com/watch?v=UjaAxUO6-Uw](https://www.youtube.com/watch?v=UjaAxUO6-Uw)
 - [https://en.wikipedia.org/wiki/Radioactive_decay](https://en.wikipedia.org/wiki/Radioactive_decay)
 - [https://en.wikipedia.org/wiki/Quantum_mechanics](https://en.wikipedia.org/wiki/Quantum_mechanics)

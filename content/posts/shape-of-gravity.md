@@ -15,7 +15,7 @@ Have you ever wondered why the Earth is round? Why are almost everything in spac
 
 The answer is gravity.
 
-Gravity is one of the **four fundamental forces **of nature. It is well described by **Sir Isaac Newton**'s law of gravitation and later refined by Albert Einstein's **general theory of relativity**. Newton discovered that every object with mass attracts every other object with mass. The strength of this attraction is **directly proportional** to the masses of the objects and **inversely proportional** to the square of the distance between them.
+Gravity is one of the **four fundamental forces** of nature. It is well described by **Sir Isaac Newton**'s law of gravitation and later refined by Albert Einstein's **general theory of relativity**. Newton discovered that every object with mass attracts every other object with mass. The strength of this attraction is **directly proportional** to the masses of the objects and **inversely proportional** to the square of the distance between them.
 
 For everyday objects, this gravitational force is incredibly **tiny**—that's why you and I are not noticeably attracted to each other. But for an object as massive as the Earth, gravity becomes overwhelmingly strong.
 
@@ -45,7 +45,7 @@ Gravity doesn't care what shape you begin with—it always pulls you toward a sp
 
 ### Images
 
-<img src="/iwonder/images/shape-of-gravity/image_2.png" alt="Image">
+<img src="/images/shape-of-gravity/image_2.png" alt="Image">
 
 <br>
 <!--References-->

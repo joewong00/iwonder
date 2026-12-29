@@ -38,10 +38,10 @@ Resolution of bacterial infections involves the interplay of completion of antib
 ### Images
 
 <div class="image-gallery">
-<img src="/iwonder/images/antibiotic-resistance/image_2.png" alt="Image">
-<img src="/iwonder/images/antibiotic-resistance/image_3.png" alt="Image">
-<img src="/iwonder/images/antibiotic-resistance/image_4.png" alt="Image">
-<img src="/iwonder/images/antibiotic-resistance/image_5.png" alt="Image">
+<img src="/images/antibiotic-resistance/image_2.png" alt="Image">
+<img src="/images/antibiotic-resistance/image_3.png" alt="Image">
+<img src="/images/antibiotic-resistance/image_4.png" alt="Image">
+<img src="/images/antibiotic-resistance/image_5.png" alt="Image">
 </div>
 
 <br>
@@ -52,9 +52,9 @@ Resolution of bacterial infections involves the interplay of completion of antib
 
 - Cameranesi, M. M., Limansky, A. S., & Viale, A. M. (2020). Plasmid transfer by conjugation in gram-negative bacteria: From the cellular to the community level. *Microbiology and Molecular Biology Reviews*, *84*(4). [https://pmc.ncbi.nlm.nih.gov/articles/PMC7690428/](https://pmc.ncbi.nlm.nih.gov/articles/PMC7690428/)
 - del Solar, G., Giraldo, R., Ruiz-Echevarría, M. J., Espinosa, M., & Díaz-Orejas, R. (1998). Replication and control of circular bacterial plasmids. *Microbiology and Molecular Biology Reviews*, *62*(2), 434–464. [https://pmc.ncbi.nlm.nih.gov/articles/PMC98921/](https://pmc.ncbi.nlm.nih.gov/articles/PMC98921/)
-- McQuillen, R., & Xiao, J. (2016). FtsZ and the division of prokaryotic cells and organelles. *Nature Reviews Microbiology*, *14*(1), 42–51. [https://pmc.ncbi.nlm.nih.gov/articles/PMC4757588/](https://www.notion.so/34f34b983dfc80d19d85ef048b80e5c1?v=34f34b983dfc8004a838000cb3b54336&p=35034b983dfc8097b5b7c8908797f761&pm=s)
-- Parihar, S., Gupta, S., & Singh, R. (2024). Revealing antibiotic resistance's ancient roots: Insights from pristine ecosystems. *Frontiers in Microbiology*, *15*, 1445155. [https://doi.org/10.3389/fmicb.2024.1445155](https://www.notion.so/34f34b983dfc80d19d85ef048b80e5c1?v=34f34b983dfc8004a838000cb3b54336&p=35034b983dfc8097b5b7c8908797f761&pm=s)
-- Perry, J., Waglechner, N., & Wright, G. (2016). The prehistory of antibiotic resistance. *Cold Spring Harbor Perspectives in Medicine*, *6*(6), a025197. [https://pmc.ncbi.nlm.nih.gov/articles/PMC4888810/](https://www.notion.so/34f34b983dfc80d19d85ef048b80e5c1?v=34f34b983dfc8004a838000cb3b54336&p=35034b983dfc8097b5b7c8908797f761&pm=s)
-- Ritchie, H., & Roser, M. (2024). Antibiotics and antibiotic resistance. *Our World in Data*. [https://ourworldindata.org/antibiotics](https://www.notion.so/34f34b983dfc80d19d85ef048b80e5c1?v=34f34b983dfc8004a838000cb3b54336&p=35034b983dfc8097b5b7c8908797f761&pm=s)
-- Shintani, M., Sanchez, Z. K., & Kimbara, K. (2015). Genomics of microbial plasmids: Classification and identification based on replication and transfer systems. *Frontiers in Microbiology*, *6*, 242. [https://doi.org/10.3389/fmicb.2015.00242](https://www.notion.so/34f34b983dfc80d19d85ef048b80e5c1?v=34f34b983dfc8004a838000cb3b54336&p=35034b983dfc8097b5b7c8908797f761&pm=s)
-- Sultana, S., et al. (2026). Targeting horizontal gene transfer to combat antimicrobial resistance: A review of mechanisms, drivers, and multi-omics strategies. *Infection and Drug Resistance*, *19*, 452–478. [https://www.dovepress.com/targeting-horizontal-gene-transfer-to-combat-antimicrobial-resistance--peer-reviewed-fulltext-article-IDR](https://www.notion.so/34f34b983dfc80d19d85ef048b80e5c1?v=34f34b983dfc8004a838000cb3b54336&p=35034b983dfc8097b5b7c8908797f761&pm=s)
+- McQuillen, R., & Xiao, J. (2016). FtsZ and the division of prokaryotic cells and organelles. *Nature Reviews Microbiology*, *14*(1), 42–51. [https://pmc.ncbi.nlm.nih.gov/articles/PMC4757588/](https://pmc.ncbi.nlm.nih.gov/articles/PMC4757588/)
+- Parihar, S., Gupta, S., & Singh, R. (2024). Revealing antibiotic resistance's ancient roots: Insights from pristine ecosystems. *Frontiers in Microbiology*, *15*, 1445155. [https://doi.org/10.3389/fmicb.2024.1445155](https://doi.org/10.3389/fmicb.2024.1445155)
+- Perry, J., Waglechner, N., & Wright, G. (2016). The prehistory of antibiotic resistance. *Cold Spring Harbor Perspectives in Medicine*, *6*(6), a025197. [https://pmc.ncbi.nlm.nih.gov/articles/PMC4888810/](https://pmc.ncbi.nlm.nih.gov/articles/PMC4888810/)
+- Ritchie, H., & Roser, M. (2024). Antibiotics and antibiotic resistance. *Our World in Data*. [https://ourworldindata.org/antibiotics](https://ourworldindata.org/antibiotics)
+- Shintani, M., Sanchez, Z. K., & Kimbara, K. (2015). Genomics of microbial plasmids: Classification and identification based on replication and transfer systems. *Frontiers in Microbiology*, *6*, 242. [https://doi.org/10.3389/fmicb.2015.00242](https://doi.org/10.3389/fmicb.2015.00242)
+- Sultana, S., et al. (2026). Targeting horizontal gene transfer to combat antimicrobial resistance: A review of mechanisms, drivers, and multi-omics strategies. *Infection and Drug Resistance*, *19*, 452–478. [https://www.dovepress.com/targeting-horizontal-gene-transfer-to-combat-antimicrobial-resistance--peer-reviewed-fulltext-article-IDR](https://www.dovepress.com/targeting-horizontal-gene-transfer-to-combat-antimicrobial-resistance--peer-reviewed-fulltext-article-IDR)

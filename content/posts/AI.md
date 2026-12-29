@@ -72,10 +72,10 @@ STAY TUNED
 
 <div class="row">
   <div class="column">
-    <img src="/iwonder/images/AI/mnist.png" alt="">
+    <img src="/images/AI/mnist.png" alt="">
   </div>
   <div class="column">
-    <img src="/iwonder/images/AI/ai-meme.jpg" alt="">
+    <img src="/images/AI/ai-meme.jpg" alt="">
   </div>
 </div>
 

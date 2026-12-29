@@ -44,8 +44,8 @@ Perhaps the most fascinating fact is that the rainbow you see is **unique** to y
 ### Images
 
 <div class="image-gallery">
-<img src="/iwonder/images/rainbow-part-1-formation/image_2.png" alt="Image">
-<img src="/iwonder/images/rainbow-part-1-formation/image_3.png" alt="Image">
+<img src="/images/rainbow-part-1-formation/image_2.png" alt="Image">
+<img src="/images/rainbow-part-1-formation/image_3.png" alt="Image">
 </div>
 
 <br>

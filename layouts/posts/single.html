@@ -1,5 +1,5 @@
 {{ define "main" }}
-<main class="post pt-4">
+<div class="post pt-4">
   <div class="container">
     <div class="column-md-9">
 
@@ -19,12 +19,12 @@
         </header>
 
         {{ with .Params.image }}
-          <img src="{{ . | absURL }}" alt="" class="card-img">
+          {{ partial "image.html" (dict "src" . "width" 1600 "class" "card-img") }}
         {{ end }}
           
         <br>
         <div class="content" itemprop="articleBody">
-          {{ .Content }}
+          {{ partial "content.html" . }}
         </div>
       
         {{ if .Params.series }}
@@ -97,5 +97,5 @@
 
     </div>
   </div>
-</main>
+</div>
 {{ end }}

@@ -133,8 +133,8 @@ def notion_to_markdown(blocks, slug):
                     caption = rich_text_to_markdown(block['image'].get('caption', []))
                     alt_text = caption if caption else 'Image'
                     
-                    # Markdown image format with /iwonder/ prefix for correct rendering
-                    markdown.append(f'<img src="/iwonder/{hugo_image_path}" alt="{alt_text}">')
+                    # Root-relative path; Hugo adds the site address (canonifyURLs)
+                    markdown.append(f'<img src="/{hugo_image_path}" alt="{alt_text}">')
                     image_counter += 1
                 except Exception as e:
                     print(f"Failed to download image: {e}")
@@ -250,6 +250,15 @@ def rich_text_to_markdown(rich_text):
     for text_obj in rich_text:
         text = text_obj['plain_text']
         annotations = text_obj['annotations']
+        # Markdown ignores markers next to spaces ("**bold **"), so keep the
+        # surrounding whitespace outside them
+        stripped = text.strip()
+        if not stripped:
+            result.append(text)
+            continue
+        lead = text[:len(text) - len(text.lstrip())]
+        trail = text[len(text.rstrip()):]
+        text = stripped
         # Apply markdown formatting
         if annotations['bold']:
             text = f'**{text}**'
@@ -263,12 +272,15 @@ def rich_text_to_markdown(rich_text):
         if text_obj.get('href'):
             href = text_obj['href']
             notion_id = extract_notion_id(href)
-            if notion_id:
+            if notion_id and re.match(r'https?://', stripped):
+                # Notion sometimes links a pasted URL to itself: use the URL
+                href = stripped
+            elif notion_id:
                 slug = resolve_notion_id_to_slug(notion_id)
                 if slug:
-                    href = f"../{slug}/"
+                    href = f"/posts/{slug}/"
             text = f'[{text}]({href})'
-        result.append(text)
+        result.append(f'{lead}{text}{trail}')
     return ''.join(result)
 
 def extract_properties(page):

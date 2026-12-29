@@ -2,6 +2,27 @@ baseURL = "https://joewong00.github.io/iwonder/"
 languageCode = "en"
 title = "I Wonder"
 summaryLength = 40
+# Turns "/images/..." and "/posts/..." in posts into full links, so the site
+# works at any address (a root domain or a sub-folder)
+canonifyURLs = true
+
+[taxonomies]
+  category = "categories"
+
+# Lets templates make smaller copies of the pictures in static/images
+[module]
+  [[module.mounts]]
+    source = "static"
+    target = "static"
+  [[module.mounts]]
+    source = "assets"
+    target = "assets"
+  [[module.mounts]]
+    source = "static/images"
+    target = "assets/images"
+
+[imaging]
+  quality = 80
 
 [params]
   description = "A personal dedicated blog for knowledge sharing and discussion."

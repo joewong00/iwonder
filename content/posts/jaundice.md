@@ -38,7 +38,7 @@ _Etiology_:
 
 <h3 id="image1">Images</h3>
 <div class="row">
-  <img src="/iwonder/images/jaundice/bilirubin.png" alt="" style="width:80%">
+  <img src="/images/jaundice/bilirubin.png" alt="" style="width:80%">
 </div>
 
 <br>
@@ -67,10 +67,10 @@ Most babies with jaundice don't usually need treatment and the condition will ge
 <h3 id="image2">Images</h3>
 <div class="row">
   <div class="column">
-    <img src="/iwonder/images/jaundice/phototherapy.jpg" alt="">
+    <img src="/images/jaundice/phototherapy.jpg" alt="">
   </div>
   <div class="column">
-    <img src="/iwonder/images/jaundice/phototherapy2.jpg" alt="">
+    <img src="/images/jaundice/phototherapy2.jpg" alt="">
   </div>
 </div>
 

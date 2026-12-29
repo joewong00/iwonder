@@ -28,27 +28,13 @@ It is amazing how mathematicians come up with such interesting number. If you tr
 
 
 <br>
-<!--Keywords-->
-<hr>
-
-### Keywords
-
-
-<br>
 <!--Images-->
 <hr>
 
 ### Images
 
-<div class="row">
-	<div class="column">
-		<img src="/iwonder/images/" alt="">
-	</div>
+<div class="image-gallery">
+<img src="/images/graham's-number/graham3.jpeg" alt="Up-arrow notation: from multiplication to pentation">
+<img src="/images/graham's-number/graham4.jpeg" alt="Expanding g1, 3↑↑↑↑3">
+<img src="/images/graham's-number/graham2.jpeg" alt="Building Graham's number, g64, from g1">
 </div>
-
-  
-<br>
-<!--References-->
-<hr>
-
-### References

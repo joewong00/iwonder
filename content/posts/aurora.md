@@ -44,7 +44,7 @@ In a world full of sunsets, be the aurora.
 
 ### Images
 
-<img src="/iwonder/images/aurora/image_2.png" alt="Image">
+<img src="/images/aurora/image_2.png" alt="Image">
 
 <br>
 <!--References-->

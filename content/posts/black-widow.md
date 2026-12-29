@@ -18,7 +18,7 @@ Female black widow spiders are **significantly larger** than males—sometimes m
 
 When a male approaches a female’s web, he carefully produces specific vibrations to signal that he is not prey. This is often described as a kind of courtship “dance.” If the female is receptive, mating can occur.
 
-However, in some cases, the male may be **attacked and eaten** either during or after mating, similar to [Praying Mantis](../praying-mantis). This behavior is known as **sexual cannibalism**, and it is observed in certain instances of the species Black widow spider, though it does not happen every time, hence the name “widow”.
+However, in some cases, the male may be **attacked and eaten** either during or after mating, similar to [Praying Mantis](/posts/praying-mantis/). This behavior is known as **sexual cannibalism**, and it is observed in certain instances of the species Black widow spider, though it does not happen every time, hence the name “widow”.
 
 After mating, the female can store sperm for later fertilization, allowing her to produce multiple egg sacs over time.
 
@@ -42,7 +42,7 @@ A deadly romance—written by evolution.
 
 ### Images
 
-<img src="/iwonder/images/black-widow/image_2.jpg" alt="Image">
+<img src="/images/black-widow/image_2.jpg" alt="Image">
 
 <br>
 <!--References-->

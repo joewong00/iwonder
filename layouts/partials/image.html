@@ -1,0 +1,10 @@
+{{- /* Shows a picture from static/images as a smaller WebP copy.
+     Takes: src, width, class, alt, lazy */ -}}
+{{- $img := resources.Get .src -}}
+{{- $url := .src | absURL -}}
+{{- with $img -}}
+  {{- $w := math.Min $.width .Width | int -}}
+  {{- $img = .Resize (printf "%dx webp" $w) -}}
+  {{- $url = $img.Permalink -}}
+{{- end -}}
+<img src="{{ $url }}" alt="{{ .alt }}"{{ with .class }} class="{{ . }}"{{ end }}{{ with $img }} width="{{ .Width }}" height="{{ .Height }}"{{ end }}{{ if .lazy }} loading="lazy"{{ end }}>

@@ -64,8 +64,8 @@ This idea became one of the two fundamental postulates of Special Relativity, an
 ### Images
 
 <div class="image-gallery">
-<img src="/iwonder/images/special-relativity-part-1-nothing-outruns-light/image_2.png" alt="Image">
-<img src="/iwonder/images/special-relativity-part-1-nothing-outruns-light/image_3.png" alt="Image">
+<img src="/images/special-relativity-part-1-nothing-outruns-light/image_2.png" alt="Image">
+<img src="/images/special-relativity-part-1-nothing-outruns-light/image_3.png" alt="Image">
 </div>
 
 <br>

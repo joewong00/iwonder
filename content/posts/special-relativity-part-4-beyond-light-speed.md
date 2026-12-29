@@ -41,7 +41,7 @@ So what do you think? Is the speed of light truly the universe's ultimate speed 
 
 ### Images
 
-<img src="/iwonder/images/special-relativity-part-4-beyond-light-speed/image_2.png" alt="Image">
+<img src="/images/special-relativity-part-4-beyond-light-speed/image_2.png" alt="Image">
 
 <br>
 <!--References-->

@@ -32,35 +32,11 @@ The use of steam as energy source became one of the most important advancements 
 <h3 id="image1">Images</h3>
 <div class="row">
 	<div class="column">
-		<img src="/iwonder/images/industrial-revolution/industrialrev1.jpeg" alt="">
+		<img src="/images/industrial-revolution/industrialrev1.jpeg" alt="">
 	</div>
 </div>
 
-<br>
-<br>
-<hr>
-
-## Part 2: The Second Industrial Revolution
-
-<br>
-
-<!--Images-->
-
----
-
-<h3 id="image2">Images</h3>
-<div class="row">
-	<div class="column">
-		<img src="/iwonder/images/" alt="">
-	</div>
-</div>
-
-<br>
-<!--Keywords-->
-
----
-
-## Keywords
+<!-- Part 2: The Second Industrial Revolution (not written yet) -->
 
 <br>
 <!--References-->
@@ -78,5 +54,3 @@ The use of steam as energy source became one of the most important advancements 
 [(43) Coal, Steam, and The Industrial Revolution: Crash Course World History #32 - YouTube](https://www.youtube.com/watch?v=zhL5DCizj5c&t=97s)
 
 [(43) The First Industrial Revolution - YouTube](https://www.youtube.com/watch?v=4ywMMZg9clE)
-
-### Part 2
